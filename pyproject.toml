@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mac-task-timeline"
+version = "0.1.0rc1"
+description = "A read-only view of launchd schedules and observed run counts on macOS."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Feng Shen" }]
+dependencies = []
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+mac-task-timeline = "mac_task_timeline.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mac_task_timeline"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/examples", "/tests", "/README*.md", "/LICENSE", "/SECURITY.md", "/CONTRIBUTING.md", "/CHANGELOG.md", "/pyproject.toml"]
+
+[tool.ruff]
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+*.db*
+*.sqlite*
+*.log
+*.plist
+*.html
+snapshot*.json
+*.egg-info/
+dist/
+build/
+.coverage
+.ruff_cache/
+.pytest_cache/
